@@ -1,0 +1,4 @@
+backend/models
+backend/routes
+backend/controllers
+frontend/src/components
