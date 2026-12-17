@@ -224,16 +224,11 @@ MongoDB Atlas
 
 ## Screenshots and Demonstration
 
-The following screenshots show the main features of the TaskFlow application.
-
 ### Dashboard
 ![TaskFlow Dashboard](screenshots/dashboard.png)
 
-### Task Management
-![Task Management](screenshots/task-management.png)
-
 ### Add or Edit Task
-![Add or Edit Task](screenshots/task-form.png)
+![Add or Edit Task](screenshots/task_form.png)
 
 ## AI Development Experience – Code0
 
