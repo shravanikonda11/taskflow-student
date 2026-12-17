@@ -191,9 +191,7 @@ MongoDB Atlas can be used as the cloud database service.
 
 [https://github.com/shravanikonda11/taskflow-student](https://github.com/shravanikonda11/taskflow-student)
 
-## Conclusion
 
-TaskFlow provides a simple and effective way for students to organize their academic activities, manage deadlines, prioritize tasks, and monitor their progress through a centralized task management application.
 ## Application Architecture
 
 TaskFlow follows a client-server architecture.
@@ -226,12 +224,16 @@ MongoDB Atlas
 
 ## Screenshots and Demonstration
 
-Screenshots of the TaskFlow application should be added here.
+The following screenshots show the main features of the TaskFlow application.
 
-The screenshots demonstrate:
-- Main dashboard and task statistics.
-- Adding and managing tasks.
-- Task priorities, deadlines, search and filters.
+### Dashboard
+![TaskFlow Dashboard](screenshots/dashboard.png)
+
+### Task Management
+![Task Management](screenshots/task-management.png)
+
+### Add or Edit Task
+![Add or Edit Task](screenshots/task-form.png)
 
 ## AI Development Experience – Code0
 
